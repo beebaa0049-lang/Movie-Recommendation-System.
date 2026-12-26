@@ -1,4 +1,5 @@
 # 🎬 Movie Recommendation System
+### Live App: https://movie-recommendation-system-deqdte9mn67ip6ye9e9qvx.streamlit.app/
 
 ## 📌 Project Overview
 This project is an intelligent recommendation system developed as part of the EncoderX Remote Internship. The system suggests movies to users based on the genre of a movie they select using a Content-Based Filtering approach.
